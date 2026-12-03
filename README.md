@@ -55,6 +55,12 @@ Or from a local clone:
 /plugin install reasonable-agents@reasonable-agents
 ```
 
+**Not in the Claude plugin directory.** In November 2026 the directory's review declined v0.1.1. The
+directory accepts command hooks and shell scripts only from "Verified organizations", and this plugin's
+enforcement is two command hooks that run bash. That's a fair rule for code that runs on your machine. Dropping
+the hooks to get listed would turn the review back into a file you hope the agent reads, so the plugin installs
+from this repo's own marketplace instead.
+
 ## Quickstart — watch it block (≈ 2 minutes)
 
 This uses the bundled fixture pair in `fixtures/` to demonstrate enforcement end-to-end. From a clone of this
